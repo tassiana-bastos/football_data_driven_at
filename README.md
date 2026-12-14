@@ -145,7 +145,8 @@ football_data_driven_at/
 ├── README.md
 ├── requirements.txt
 ├── run_api.py
-└── run_streamlit.py
+├── run_streamlit.py
+└── testar_groq.py
 ```
 
 ## Publicação no GitHub
